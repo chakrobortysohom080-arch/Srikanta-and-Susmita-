@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#8b0718">
+<title>গৃহলক্ষ্মী বরণ | শ্রীকান্ত ♥ সুস্মিতা</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Bengali:wght@400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--red:#b5092b;--deep:#650817;--wine:#390611;--gold:#e7b84e;--gold2:#ffdf83;--cream:#fff5d9;--paper:#fff9e9;--ink:#7d2019;--orange:#f36b20}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#f8e4b7;color:var(--ink);font-family:"Noto Serif Bengali",serif;overflow-x:hidden}
+button,a{font:inherit}.bn{font-family:"Noto Serif Bengali",serif}.en{font-family:"Playfair Display",serif}
+#petals{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:20}
+.petal{position:absolute;top:-35px;width:12px;height:18px;border-radius:80% 15% 80% 20%;background:linear-gradient(135deg,#ffb0c0,#ed3270 65%,#b81443);box-shadow:0 2px 8px #9b163d44;animation:petalFall linear infinite}
+.petal.gold{background:linear-gradient(135deg,#fff0ad,#d99a24)}
+@keyframes petalFall{to{transform:translate3d(var(--drift),110vh,0) rotate(780deg)}}
+.spark{position:fixed;width:4px;height:4px;border-radius:50%;background:#fff0a7;box-shadow:0 0 10px 3px #ffdc7a88;pointer-events:none;z-index:3;animation:spark 5s ease-in-out infinite}
+@keyframes spark{0%,100%{opacity:0;transform:scale(.5)}50%{opacity:1;transform:scale(1.5)}}
+.hero{min-height:100svh;position:relative;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden;padding:34px 18px 45px;background:radial-gradient(ellipse at center,#fff9e7 0 33%,#ffe9bd 60%,#f4d28d 100%)}
+.hero:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(135deg,transparent 0 24px,#c18c3020 25px 26px),repeating-linear-gradient(45deg,transparent 0 24px,#c18c3018 25px 26px);mask-image:linear-gradient(#000,transparent 85%)}
+.curtain{position:absolute;top:0;bottom:0;width:16%;background:linear-gradient(90deg,#870619,#e11a36 48%,#790719);box-shadow:inset -12px 0 18px #4b001b55;z-index:1}
+.curtain.left{left:0;clip-path:polygon(0 0,100% 0,75% 100%,0 100%)}.curtain.right{right:0;clip-path:polygon(0 0,100% 0,100% 100%,25% 100%)}
+.hero-inner{position:relative;z-index:2;width:min(620px,100%);min-height:86svh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:95px 18px 45px;border:1px solid #dcae48;border-radius:48% 48% 22px 22px/18% 18% 22px 22px;background:linear-gradient(180deg,#fffdf3ed,#fff4d9ed);box-shadow:0 0 0 8px #fff8e3aa,0 0 0 10px #d9a73c66,0 20px 60px #7b2b1230;animation:heroEnter 1.6s ease both}
+@keyframes heroEnter{from{opacity:0;transform:translateY(30px) scale(.96)}to{opacity:1;transform:none}}
+.garland{position:absolute;top:0;left:-4%;width:108%;height:110px;display:flex;align-items:flex-start;justify-content:center;gap:3px;overflow:hidden;z-index:4;filter:drop-shadow(0 7px 4px #a24b2433)}
+.flower{font-size:clamp(21px,5vw,38px);line-height:1;animation:sway 3s ease-in-out infinite alternate;transform-origin:top center}
+.flower:nth-child(2n){animation-delay:.5s}.flower:nth-child(3n){animation-delay:1s}
+@keyframes sway{to{transform:rotate(13deg) translateY(4px)}}
+.hangings{position:absolute;top:65px;left:0;right:0;display:flex;justify-content:space-around;color:#c88a18;font-size:26px}
+.lamp{position:absolute;bottom:24px;display:flex;gap:22px;font-size:28px;filter:drop-shadow(0 0 10px #ffb900)}
+.hero-kicker{font-size:14px;letter-spacing:5px;color:#9b5b12;font-weight:700;margin:15px 0}
+.hero-title{font-size:clamp(39px,9vw,70px);line-height:1.35;color:#c52a12;text-shadow:0 2px 0 #ffe5a2,0 6px 14px #9d301533;margin:0;font-weight:800}
+.hero-names{font-size:clamp(25px,6vw,42px);font-weight:700;color:#a80e2b;margin:15px 0 4px}
+.hero-date{color:#9a651b;letter-spacing:4px;font:600 15px "Playfair Display",serif;border-top:1px solid #d9ae4e;border-bottom:1px solid #d9ae4e;padding:10px 18px;margin:14px 0}
+.sunflower{font-size:clamp(75px,18vw,130px);line-height:1.1;display:inline-block;margin:10px 0;filter:drop-shadow(0 8px 10px #a55a2530);animation:flowerPulse 4s ease-in-out infinite}
+@keyframes flowerPulse{50%{transform:rotate(8deg) scale(1.06)}}
+.gold-button{border:1px solid #e9bd50;border-radius:50px;padding:14px 30px;background:linear-gradient(120deg,#ffe56f,#ffbd00);color:#9b240c;font-weight:800;font-size:20px;box-shadow:0 8px 22px #9d5a1740;cursor:pointer;transition:.3s}
+.gold-button:hover{transform:translateY(-3px);box-shadow:0 14px 28px #9d5a1755}
+section.content{position:relative;max-width:760px;margin:28px auto;padding:0 14px}
+.paper{position:relative;background:linear-gradient(145deg,#fff9e7,#ffefc9);border:5px double #e0ad3f;border-radius:26px;padding:clamp(25px,6vw,48px) clamp(18px,5vw,42px);box-shadow:0 12px 28px #85511d24;outline:1px solid #fff8dc;outline-offset:-12px;overflow:hidden}
+.paper:before{content:"";position:absolute;inset:0;background-image:radial-gradient(#d5a54b33 1px,transparent 1px);background-size:22px 22px;opacity:.45;pointer-events:none}
+.paper>*{position:relative;z-index:1}
+.top-ornament{text-align:center;color:#c18a20;font-size:30px;margin-bottom:8px}
+.sacred{text-align:center;font-size:16px;color:#9b4d18;font-weight:700;letter-spacing:2px;margin:0 0 10px}
+.section-title{text-align:center;font-size:clamp(29px,6vw,43px);color:#b51c13;margin:0 0 8px;font-weight:800;line-height:1.5}
+.section-sub{text-align:center;font:500 22px "Playfair Display",serif;color:#b57b20;margin:0 0 26px}
+.intro-text{font-size:19px;line-height:2;text-align:center;color:#713126}
+.identity-card{position:relative;margin:22px auto;padding:25px 20px;background:#fff9e9;border:1px solid #e8c66e;border-radius:22px;box-shadow:inset 0 0 0 5px #fff2d3,0 8px 18px #a15d1720;max-width:620px}
+.identity-card:after{content:"✿";position:absolute;right:16px;top:8px;color:#e9b54a;font-size:28px;opacity:.8}
+.identity-icon{text-align:center;font-size:35px;margin-bottom:5px}
+.identity-label{text-align:center;color:#a36b19;font:700 12px "Playfair Display",serif;letter-spacing:4px;margin:0}
+.identity-card h3{text-align:center;font-size:27px;color:#b51c13;margin:8px 0 18px}
+.identity-card p{font-size:18px;line-height:1.9;margin:3px 0;color:#792d21}
+.identity-card strong{color:#a84d13}
+.address{margin-top:12px!important;padding:10px 12px;background:#fff1cc;border-radius:12px}
+.divider-orn{text-align:center;color:#c58d20;font-size:25px;margin:8px}
+.invite-copy{font-size:18px;line-height:2.1;text-align:justify;color:#722e22}
+.invite-copy .salute{font-weight:700;color:#b51c13}
+.event-list{max-width:590px;margin:20px auto 0}
+.event-row{display:grid;grid-template-columns:56px 1fr;gap:15px;align-items:center;padding:18px 4px;border-bottom:1px dashed #d9b45f}
+.event-row:last-child{border:0}
+.event-icon{width:48px;height:48px;border:1px solid #d8a63e;background:#fff2c7;border-radius:50%;display:grid;place-items:center;font-size:24px}
+.event-row h3{margin:0;color:#b51c13;font-size:22px}
+.event-row p{margin:4px 0 0;font-size:17px;line-height:1.8;color:#723326}
+.venue-box{text-align:center;margin-top:18px;padding:20px;border:1px solid #e2bd62;border-radius:20px;background:#fff7df}
+.venue-box h3{font-size:27px;color:#ae2013;margin:8px}
+.venue-box p{font-size:18px;line-height:1.8;margin:6px}
+.map-link{display:inline-block;margin-top:12px;padding:12px 20px;border-radius:40px;background:linear-gradient(120deg,#ffe36f,#e8b43b);color:#791018;text-decoration:none;font-weight:700}
+.final-card{background:radial-gradient(ellipse at center,#8f1229,#4d0616 75%);color:#ffe6a0;border:2px solid #d4a23c;box-shadow:0 0 0 7px #fff1cf,0 15px 38px #4d061633;text-align:center}
+.final-card:before{background-image:repeating-linear-gradient(45deg,transparent 0 24px,#e7bd5730 25px 26px),repeating-linear-gradient(-45deg,transparent 0 24px,#e7bd5720 25px 26px);opacity:.35}
+.final-card .section-title{color:#ffdb76}.final-card p{color:#ffedbf}
+.final-ornament{font-size:48px;color:#e5b548;margin:0 0 12px}
+.final-names{font-size:clamp(30px,7vw,48px);font-weight:800;color:#ffdf83;margin:15px 0}
+.signature{font-size:23px;line-height:1.9;color:#ffdf83;margin-top:22px}
+.footer{text-align:center;color:#fff0c5;background:#650817;padding:30px 12px 45px;margin-top:38px}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .9s ease,transform .9s ease}.reveal.show{opacity:1;transform:none}
+.leaves{position:absolute;bottom:0;font-size:48px;opacity:.85;filter:drop-shadow(0 4px 4px #30500044)}.leaves.left{left:-8px}.leaves.right{right:-8px;transform:scaleX(-1)}
+@media(max-width:520px){.curtain{width:10%}.hero-inner{min-height:88svh;padding:95px 13px 50px}.garland{height:90px}.flower{font-size:25px}.paper{border-width:4px;border-radius:22px;padding:30px 17px}.identity-card{padding:23px 15px}.identity-card p{font-size:16px}.invite-copy{font-size:16px}.event-row p{font-size:15px}.section-sub{font-size:19px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+
+/* ===== Premium royal wedding refinement ===== */
+:root{
+ --royal:#650817;--ruby:#9f1027;--antique:#b77a20;--champagne:#fff4d4;
+ --ivory:#fffaf0;--soft-gold:#f2d58b;--deep-ink:#5e211d
+}
+body{
+ background:
+  radial-gradient(circle at 12% 8%,#fff8df 0 2px,transparent 3px),
+  radial-gradient(circle at 85% 32%,#d9a94b22 0 2px,transparent 3px),
+  linear-gradient(135deg,#f9e9c5,#f2d39b 48%,#faebcb);
+ background-size:38px 38px,52px 52px,auto;
+}
+.hero{
+ background:
+  radial-gradient(ellipse at 50% 44%,#9f142d 0%,#72091e 48%,#3e0612 100%);
+ padding:clamp(22px,5vw,44px) 15px;
+}
+.hero:before{
+ background:
+  repeating-linear-gradient(45deg,transparent 0 22px,#f6d88b0b 23px 24px),
+  repeating-linear-gradient(-45deg,transparent 0 22px,#f6d88b0b 23px 24px),
+  radial-gradient(circle at 50% 48%,#f8d77b12,transparent 60%);
+ mask-image:none;
+}
+.hero-inner{
+ min-height:88svh;width:min(680px,100%);padding:112px clamp(20px,6vw,55px) 58px;
+ border:1px solid #e5bf63;border-radius:30px;
+ background:
+  radial-gradient(circle at 50% 40%,#8b1228ee,#5b0719f5 72%);
+ box-shadow:0 0 0 5px #f5d98a22,0 0 0 8px #c08a2c,0 0 0 12px #fff0c5,0 26px 65px #25020c80;
+}
+.hero-inner:before{
+ content:"";position:absolute;inset:13px;border:1px solid #e7c56d88;border-radius:22px;pointer-events:none
+}
+.hero-inner:after{
+ content:"❧";position:absolute;bottom:18px;left:50%;transform:translateX(-50%);
+ color:#e8c36c;font-size:26px;letter-spacing:14px;white-space:nowrap
+}
+.curtain{opacity:.0}
+.garland{top:12px;height:85px;filter:drop-shadow(0 5px 7px #21020b88)}
+.hangings{top:80px;color:#f2d58b}
+.hero-kicker{color:#f2d58b;letter-spacing:3px;text-shadow:0 2px 10px #0005}
+.hero-title{
+ color:#ffe6a1;text-shadow:0 2px 0 #8a3d16,0 5px 18px #0008;
+ font-size:clamp(43px,10vw,76px);line-height:1.32;letter-spacing:1px
+}
+.hero-names{color:#ffe3a0;text-shadow:0 3px 12px #0007;font-size:clamp(27px,6vw,45px)}
+.hero-date{color:#ffe6a1;border-color:#d7ae55;background:#ffffff09;border-radius:40px;letter-spacing:3px}
+.sunflower{filter:drop-shadow(0 8px 12px #16020a88)}
+.gold-button{
+ color:#68101c;background:linear-gradient(120deg,#fff0b5,#e9b849 48%,#ffe9a0);
+ border:1px solid #fff0b2;box-shadow:0 8px 0 #9b641c,0 15px 28px #18020a55;
+ padding:15px 34px
+}
+.gold-button:hover{transform:translateY(-4px);box-shadow:0 11px 0 #9b641c,0 20px 32px #18020a66}
+section.content{max-width:820px;margin:clamp(24px,5vw,42px) auto;padding:0 15px}
+.paper{
+ border:1px solid #d7a84a;border-radius:30px;
+ background:linear-gradient(145deg,#fffdf5 0%,#fff5dd 55%,#ffedc8 100%);
+ box-shadow:0 15px 36px #70400f22,0 3px 0 #fff9e9 inset;
+ padding:clamp(30px,6vw,58px) clamp(20px,6vw,54px);
+ outline:1px solid #edcf88;outline-offset:-9px
+}
+.paper:before{
+ background:
+  radial-gradient(#d4a44a30 1px,transparent 1.5px);
+ background-size:24px 24px;opacity:.32
+}
+.top-ornament{font-size:35px;color:#bd8628;text-shadow:0 2px 0 #fff}
+.sacred{color:#a66d1d;letter-spacing:3px}
+.section-title{color:#8d1025;text-shadow:0 2px 0 #fff0d2;letter-spacing:.2px}
+.section-sub{color:#b27a20}
+.identity-card{
+ border:1px solid #d9b45f;border-radius:25px;
+ background:linear-gradient(145deg,#fffdf5,#fff1d0);
+ box-shadow:0 12px 26px #86531a18,inset 0 0 0 6px #fff8e8;
+ padding:clamp(24px,5vw,38px)
+}
+.identity-card:before{content:"";position:absolute;inset:10px;border:1px solid #efd9a7;border-radius:17px;pointer-events:none}
+.identity-card:after{color:#d4a03e;opacity:.5}
+.identity-icon{font-size:42px;filter:drop-shadow(0 3px 5px #b57b2933)}
+.identity-label{letter-spacing:4px;color:#a87523}
+.identity-card h3{color:#8d1025;font-size:clamp(24px,5vw,31px)}
+.identity-card p{position:relative;z-index:1;color:#64241f}
+.identity-card strong{color:#a36318}
+.address{background:linear-gradient(90deg,#fff0c8,#fff8e7)!important;border:1px solid #f0dba9}
+.divider-orn{color:#bd8628;text-shadow:0 1px #fff}
+.invite-copy{color:#5f2922;line-height:2.15}
+.invite-copy .salute{color:#9b1527}
+.event-row{border-color:#e2c47f;padding:20px 6px}
+.event-icon{background:linear-gradient(145deg,#fff8df,#f5dfa5);border-color:#d5a13d;box-shadow:0 4px 12px #a66d1b20}
+.event-row h3{color:#941328}
+.venue-box{background:linear-gradient(145deg,#fffdf4,#fff0cc);border:1px solid #dcb45e;box-shadow:inset 0 0 0 5px #fff9e8}
+.venue-box h3{color:#901126}
+.map-link{background:linear-gradient(120deg,#fff0a8,#e5b13e);box-shadow:0 5px 14px #9a641c30;border:1px solid #e3bd65;transition:.25s}
+.map-link:hover{transform:translateY(-3px);box-shadow:0 9px 20px #9a641c40}
+.final-card{
+ background:
+  radial-gradient(circle at 50% 40%,#9d1932 0%,#6d0b20 50%,#3f0612 100%);
+ border:1px solid #e4bd63;box-shadow:0 0 0 5px #fff2d0,0 0 0 7px #c28b2d,0 18px 40px #4d061633
+}
+.final-card:after{content:"";position:absolute;inset:11px;border:1px solid #e4bd6380;border-radius:20px;pointer-events:none}
+.final-card .section-title,.final-card p,.final-card .signature{color:#ffe6a4}
+.final-names{color:#ffe6a4;text-shadow:0 3px 14px #1b0208aa}
+.footer{background:linear-gradient(135deg,#3e0612,#76091e);border-top:1px solid #d3a247}
+.petal{filter:drop-shadow(0 4px 5px #740b2a55)}
+.reveal{transition:opacity 1s ease,transform 1s cubic-bezier(.2,.75,.2,1)}
+@media(max-width:520px){
+ .hero-inner{min-height:88svh;padding:105px 17px 58px;border-radius:24px}
+ .hero-title{font-size:clamp(43px,12vw,64px)}
+ .paper{border-radius:24px;padding:30px 17px}
+ .identity-card{border-radius:21px;padding:25px 16px}
+ .identity-card p{font-size:16px;line-height:1.85}
+ .section-title{line-height:1.45}
+}
+
+
+#reading-progress{position:fixed;top:0;left:0;width:0;height:3px;background:linear-gradient(90deg,#fff0a8,#d99d2d,#fff0a8);z-index:50;box-shadow:0 0 8px #ffdb75}
+#back-top{position:fixed;right:16px;bottom:18px;width:44px;height:44px;border-radius:50%;border:1px solid #e6c16d;background:linear-gradient(145deg,#fff0b0,#dba63c);color:#6e0b1d;font-size:25px;box-shadow:0 5px 18px #4b071d44;z-index:30;opacity:0;pointer-events:none;transform:translateY(10px);transition:.3s;cursor:pointer}
+#back-top.visible{opacity:1;pointer-events:auto;transform:none}
+
+
+/* Refined wedding schedule: clean, balanced and mobile-first */
+.event-list{
+  max-width:640px;
+  margin:28px auto 0;
+  display:flex;
+  flex-direction:column;
+  gap:18px;
+}
+.event-row{
+  display:grid;
+  grid-template-columns:64px minmax(0,1fr);
+  gap:17px;
+  align-items:center;
+  padding:20px 22px;
+  border:1px solid #e4c77e;
+  border-radius:20px;
+  background:linear-gradient(135deg,#fffdf7,#fff4d9);
+  box-shadow:0 8px 20px #81521a12,inset 0 0 0 4px #fff9eb;
+  border-bottom:1px solid #e4c77e;
+}
+.event-icon{
+  width:58px;height:58px;
+  font-size:27px;
+  border:1px solid #d5a13d;
+  background:linear-gradient(145deg,#fff9e7,#f5dfa5);
+  box-shadow:0 5px 13px #a66d1b20;
+}
+.event-row h3{font-size:clamp(20px,4vw,25px);margin:0 0 5px}
+.event-row p{font-size:clamp(15px,3.2vw,18px);line-height:1.8;margin:0}
+.venue-box{
+  margin:0;
+  padding:28px 20px;
+  border-radius:24px;
+  background:linear-gradient(145deg,#fffdf5 0%,#fff4d7 100%);
+  border:1px solid #dfb95f;
+  box-shadow:0 10px 25px #80501a18,inset 0 0 0 5px #fff9e8;
+  text-align:center;
+}
+.venue-box>div:first-child{font-size:42px!important;margin-bottom:8px}
+.venue-box h3{font-size:clamp(24px,5vw,30px);margin:6px 0 12px}
+.venue-box p{font-size:clamp(16px,3.4vw,19px);line-height:1.9;margin:5px 0}
+.map-link{
+  display:inline-flex;align-items:center;justify-content:center;
+  min-height:52px;padding:12px 26px;margin-top:18px;
+  font-size:17px;border-radius:40px;
+}
+.event-divider{
+  display:flex;align-items:center;gap:12px;
+  color:#bd8628;justify-content:center;font-size:18px;margin:0;
+}
+.event-divider:before,.event-divider:after{
+  content:"";height:1px;flex:1;max-width:100px;
+  background:linear-gradient(90deg,transparent,#d8b45f);
+}
+.event-divider:after{background:linear-gradient(90deg,#d8b45f,transparent)}
+@media(max-width:520px){
+ .event-list{gap:14px;margin-top:20px}
+ .event-row{grid-template-columns:52px minmax(0,1fr);gap:12px;padding:16px 13px;border-radius:17px}
+ .event-icon{width:48px;height:48px;font-size:23px}
+ .venue-box{padding:24px 14px;border-radius:20px}
+ .map-link{width:100%;font-size:16px;padding:12px 14px}
+}
+
+
+/* ===== Final responsive page sizing and spacing ===== */
+html{
+  width:100%;
+  max-width:100%;
+  overflow-x:clip;
+  scroll-padding-top:16px;
+}
+body{
+  width:100%;
+  min-width:0;
+  max-width:100%;
+  overflow-x:clip;
+  -webkit-text-size-adjust:100%;
+}
+img,svg,video,iframe{max-width:100%}
+.hero{
+  width:100%;
+  min-height:100svh;
+  min-height:100dvh;
+  padding:
+    max(22px,env(safe-area-inset-top))
+    clamp(12px,3vw,24px)
+    max(30px,env(safe-area-inset-bottom));
+}
+.hero-inner{
+  width:min(100%,680px);
+  min-height:min(850px,calc(100svh - 64px));
+  min-height:min(850px,calc(100dvh - 64px));
+  height:auto;
+  margin:auto;
+  padding:clamp(105px,15vh,145px) clamp(16px,5vw,48px) 76px;
+}
+section.content{
+  width:min(100%,850px);
+  max-width:850px;
+  margin:clamp(18px,3.5vw,34px) auto;
+  padding-inline:clamp(10px,2.5vw,18px);
+}
+.paper{
+  width:100%;
+  min-width:0;
+  padding:clamp(25px,5vw,52px) clamp(15px,5vw,48px);
+  border-radius:clamp(20px,3vw,30px);
+}
+.paper>*{min-width:0}
+.section-title{
+  font-size:clamp(27px,5vw,42px);
+  overflow-wrap:anywhere;
+}
+.section-sub{font-size:clamp(18px,3vw,23px)}
+.identity-card{
+  width:100%;
+  max-width:640px;
+  padding:clamp(22px,4vw,36px) clamp(14px,4vw,30px);
+}
+.identity-card p,.invite-copy,.event-row p,.venue-box p{
+  overflow-wrap:anywhere;
+  word-break:normal;
+}
+.invite-copy{
+  font-size:clamp(16px,2.5vw,19px);
+  line-height:2;
+}
+.event-list{width:100%;max-width:650px}
+.final-card{width:100%}
+.footer{width:100%;padding-bottom:max(34px,env(safe-area-inset-bottom))}
+#back-top{right:max(14px,env(safe-area-inset-right));bottom:max(14px,env(safe-area-inset-bottom))}
+@media(max-width:600px){
+  .hero{padding:16px 12px 24px}
+  .hero-inner{
+    min-height:calc(100svh - 40px);
+    min-height:calc(100dvh - 40px);
+    padding:104px 16px 68px;
+    border-radius:24px;
+  }
+  .hero-kicker{font-size:12px;letter-spacing:2px}
+  .hero-title{font-size:clamp(40px,11vw,60px);line-height:1.28}
+  .hero-names{font-size:clamp(25px,7vw,36px);margin:12px 0 4px}
+  .hero-date{font-size:13px;letter-spacing:2px;padding:9px 12px}
+  .sunflower{font-size:clamp(68px,19vw,100px);margin:7px 0}
+  .gold-button{font-size:17px;padding:13px 24px;max-width:100%}
+  section.content{margin:18px auto;padding-inline:10px}
+  .paper{padding:27px 15px;border-radius:21px}
+  .top-ornament{font-size:29px}
+  .sacred{font-size:13px;letter-spacing:2px}
+  .section-title{font-size:clamp(26px,7vw,34px);line-height:1.45}
+  .identity-card{margin:17px auto;padding:22px 14px;border-radius:19px}
+  .identity-card h3{font-size:clamp(22px,6vw,27px);line-height:1.5}
+  .identity-card p{font-size:clamp(15px,4vw,17px);line-height:1.85}
+  .event-row{grid-template-columns:48px minmax(0,1fr);gap:11px;padding:15px 12px}
+  .event-icon{width:44px;height:44px;font-size:21px}
+  .event-row h3{font-size:19px;line-height:1.5}
+  .event-row p{font-size:15px;line-height:1.8}
+  .venue-box{padding:22px 13px}
+  .map-link{width:100%;white-space:normal}
+  .final-names{font-size:clamp(26px,7vw,38px);overflow-wrap:anywhere}
+  .signature{font-size:clamp(18px,4.5vw,22px)}
+}
+@media(max-width:360px){
+  .hero-inner{padding-inline:12px}
+  .hero-title{font-size:39px}
+  .hero-date{letter-spacing:1px}
+  .paper{padding-inline:12px}
+  .identity-card p{font-size:14px}
+  .event-row{grid-template-columns:42px minmax(0,1fr);gap:9px;padding-inline:9px}
+  .event-icon{width:40px;height:40px;font-size:19px}
+}
+@media(min-width:900px){
+  .hero-inner{min-height:780px}
+  section.content{margin-block:38px}
+  .paper{padding:56px 54px}
+}
+
+</style>
+</head>
+<body>
+<div id="petals"></div>
+
+<div id="reading-progress" aria-hidden="true"></div>
+<button id="back-top" aria-label="উপরে যান" title="উপরে যান">↑</button>
+
+<section class="hero" id="home">
+ <div class="curtain left"></div><div class="curtain right"></div>
+ <div class="hero-inner">
+  <div class="garland" aria-hidden="true">
+   <span class="flower">🌺</span><span class="flower">🌼</span><span class="flower">🌸</span><span class="flower">🌺</span><span class="flower">🌼</span><span class="flower">🌷</span><span class="flower">🌸</span><span class="flower">🌺</span><span class="flower">🌼</span><span class="flower">🌸</span><span class="flower">🌺</span>
+  </div>
+  <div class="hangings">🪔　✧　🪔　✧　🪔</div>
+  <p class="hero-kicker">॥ শ্রী শ্রী প্রজাপতয়ে নমঃ ॥</p>
+  <h1 class="hero-title">গৃহলক্ষ্মী<br>বরণ</h1>
+  <div class="hero-names">শ্রীকান্ত ♥ সুস্মিতা</div>
+  <div class="hero-date">✦ ২৯ জানুয়ারি ২০২৭ ✦</div>
+  <div class="sunflower">🌻</div>
+  <button class="gold-button" onclick="document.getElementById('parichoy').scrollIntoView({behavior:'smooth'})">নিমন্ত্রণ খুলুন ↓</button>
+  <div class="lamp">🪔 🪔 🪔</div>
+ </div>
+ <div class="leaves left">🌿</div><div class="leaves right">🌿</div>
+</section>
+
+<section class="content reveal" id="parichoy">
+ <div class="paper">
+  <div class="top-ornament">❖</div><p class="sacred">॥ শ্রী শ্রী প্রজাপতয়ে নমঃ ॥</p>
+  <h2 class="section-title">পরিচয়</h2><div class="divider-orn">✥</div>
+  <div class="identity-card">
+   <div class="identity-icon">🤵</div><p class="identity-label">GROOM'S FAMILY</p>
+   <h3>পাত্রের বাড়ির পরিচয়</h3>
+   <p><strong>পাত্র:</strong> কল্যাণীয় শ্রীকান্ত চক্রবর্তী</p>
+   <p><strong>পিতা:</strong> স্বর্গীয় স্বপন চক্রবর্তী</p>
+   <p><strong>মাতা:</strong> শ্রীমত্যা বাণী চক্রবর্তী</p>
+   <p><strong>ভ্রাতা:</strong> শুভদীপ চক্রবর্তী</p>
+   <p class="address"><strong>ঠিকানা:</strong> জনাই ব্যানার্জি পাড়া, জনাই, হুগলি।</p>
+  </div>
+  <div class="divider-orn">❖ ♥ ❖</div>
+  <div class="identity-card">
+   <div class="identity-icon">👰</div><p class="identity-label">BRIDE'S FAMILY</p>
+   <h3>কনের বাড়ির পরিচয়</h3>
+   <p><strong>পাত্রী:</strong> কল্যাণীয়া সুস্মিতা চক্রবর্তী</p>
+   <p><strong>পিতা:</strong> সমীর চক্রবর্তী</p>
+   <p><strong>মাতা:</strong> তৃপ্তিলতা চক্রবর্তী</p>
+   <p><strong>ভ্রাতা:</strong> সোহম চক্রবর্তী</p>
+   <p class="address"><strong>ঠিকানা:</strong> বাজেমেলিয়া, সিঙ্গুর, হুগলি।</p>
+  </div>
+  <div class="divider-orn">✥</div>
+  <div class="leaves left">🌿</div><div class="leaves right">🌿</div>
+ </div>
+</section>
+
+<section class="content reveal">
+ <div class="paper">
+  <div class="top-ornament">❀</div><p class="sacred">॥ শ্রী শ্রী প্রজাপতয়ে নমঃ ॥</p>
+  <h2 class="section-title">শুভ বিবাহের নিমন্ত্রণ</h2>
+  <p class="section-sub en">Wedding Invitation</p>
+  <div class="divider-orn">✥</div>
+  <div class="invite-copy">
+   <p class="salute">অভিনন্দন নিবেদন,</p>
+   <p>মহাশয় / মহাশয়া,</p>
+   <p>প্রজাপতি দেবের আশীর্বাদে মঙ্গল শঙ্খ ও মাঙ্গলিক আনুষ্ঠানিকতার শুভ মুহূর্তে, “যদিদং হৃদয়ং মম, তদিদং হৃদয়ং তব” উচ্চারণের মধ্য দিয়ে আগামী ১৪ই মাঘ, ১৪৩৩ (ইং ২৯শে জানুয়ারি, ২০২৭) শুক্রবার আমার জ্যেষ্ঠ পুত্র কল্যাণীয় শ্রীকান্ত-এর সহিত বাজেমেলিয়া, সিঙ্গুর নিবাসী শ্রীযুক্ত সমীর চক্রবর্তী মহাশয়ের কন্যা কল্যাণীয়া সুস্মিতার শুভ পরিণয় সুসম্পন্ন হবে।</p>
+   <p>এতদুপলক্ষে আগামী ১৬ই মাঘ, ১৪৩৩ (ইং ৩১শে জানুয়ারি, ২০২৭) রবিবার সন্ধ্যায় “নিজ বাসভবনে” আয়োজিত বধূবরণ ও প্রীতিভোজ অনুষ্ঠানে আপনার / আপনাদের উপস্থিতি সাদর কামনা করি। নবদম্পতিকে আশীর্বাদ করে বাধিত করবেন।</p>
+   <p>পত্রদ্বারা নিমন্ত্রণের ত্রুটি মার্জনা করবেন। ইতি—</p>
+  </div>
+  <div class="divider-orn">♥ ❖ ♥</div>
+  <p class="intro-text">আপনাদের ভালোবাসা, আশীর্বাদ ও উপস্থিতিই আমাদের কাছে সবচেয়ে বড় উপহার।</p>
+ </div>
+</section>
+
+<section class="content reveal" id="schedule">
+ <div class="paper">
+  <div class="top-ornament">✧</div><p class="sacred">SAVE THE DATE</p>
+  <h2 class="section-title">অনুষ্ঠানের বিবরণ</h2>
+  <p class="section-sub en">Wedding Schedule</p>
+  <div class="event-list">
+   <div class="event-row"><div class="event-icon">💍</div><div><h3>বিবাহ বাসর</h3><p>১৪ই মাঘ, ১৪৩৩<br>ইং ২৯শে জানুয়ারি, ২০২৭ · শুক্রবার</p></div></div>
+   <div class="event-row"><div class="event-icon">🪔</div><div><h3>ফুলসজ্জা ও প্রীতিভোজ</h3><p>১৬ই মাঘ, ১৪৩৩<br>ইং ৩১শে জানুয়ারি, ২০২৭ · রবিবার, সন্ধ্যায়</p></div></div>
+   <div class="venue-box"><div style="font-size:38px">🏡</div><h3>“নিজ বাসভবন”</h3><p>জনাই ব্যানার্জি পাড়া (চাঁপাতলা)<br>জনাই, হুগলি</p></div>
+   <div class="event-row"><div class="event-icon">🚉</div><div><h3>পথনির্দেশ</h3><p>হাওড়া–বর্ধমান কর্ড লাইনে জনাই রোড স্টেশন। স্টেশন হইতে অটোযোগে প্রায় ১০ মিনিটের পথ।</p></div></div>
+  </div>
+  <div class="leaves left">🌿</div><div class="leaves right">🌿</div>
+ </div>
+</section>
+
+<section class="content reveal">
+ <div class="paper final-card">
+  <div class="final-ornament">❧</div>
+  <p class="sacred" style="color:#ffdb83">WITH LOVE & BLESSINGS</p>
+  <h2 class="section-title">শ্রীকান্ত ও সুস্মিতা</h2>
+  <div class="final-names en">Srikanta ♥ Susmita</div>
+  <div class="divider-orn" style="color:#ffdb83">♡ ━━━━━ ♡</div>
+  <p style="font-size:clamp(22px,5vw,30px);line-height:1.9;font-weight:700">আপনার শুভাগমন<br>একান্ত প্রার্থনীয়</p>
+  <p class="signature">বিনীত<br><strong>শ্রীমত্যা বাণী চক্রবর্তী</strong></p>
+  <p style="color:#ffdc88;margin-top:20px">২৯ জানুয়ারি ২০২৭ · শুক্রবার  |  ৩১ জানুয়ারি ২০২৭ · রবিবার</p>
+  <div style="font-size:32px;margin-top:22px">🪔　🪔　🪔</div>
+ </div>
+</section>
+<footer class="footer">শুভ বিবাহ · শ্রীকান্ত ♥ সুস্মিতা<br><span class="en">29 January 2027</span></footer>
+<script>
+const layer=document.getElementById('petals');
+for(let i=0;i<44;i++){const p=document.createElement('i');p.className='petal'+(i%7===0?' gold':'');p.style.left=Math.random()*100+'%';p.style.animationDuration=(9+Math.random()*15)+'s';p.style.animationDelay=(-Math.random()*24)+'s';p.style.setProperty('--drift',(Math.random()*180-90)+'px');p.style.opacity=(.35+Math.random()*.6).toFixed(2);layer.appendChild(p)}
+for(let i=0;i<20;i++){const s=document.createElement('i');s.className='spark';s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';s.style.animationDelay=(-Math.random()*5)+'s';document.body.appendChild(s)}
+const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('show');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+const progressBar=document.getElementById('reading-progress');
+const backTop=document.getElementById('back-top');
+function updatePageDecor(){
+ const max=document.documentElement.scrollHeight-window.innerHeight;
+ progressBar.style.width=(max>0?(window.scrollY/max*100):0)+'%';
+ backTop.classList.toggle('visible',window.scrollY>500);
+}
+window.addEventListener('scroll',updatePageDecor,{passive:true});
+updatePageDecor();
+backTop.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+
+</script>
+</body></html>
